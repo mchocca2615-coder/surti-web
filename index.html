@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a2141">
+  <meta name="description" content="Presentación interactiva de SURTI+ sobre la validación técnica de su plan de negocio. Seminario de Tesis II, MBA 2026.">
+  <title>SURTI+ · Validación técnica del plan de negocio</title>
+  <link rel="icon" href="assets/surti.png">
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="laminas.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#presentacion">Ir a la presentación</a>
+<header class="masthead">
+  <div class="shell masthead-inner">
+    <a class="brand" href="#lamina-08" aria-label="SURTI+, primera lámina"><img src="assets/surti.png" alt="SURTI+"></a>
+    <a class="download" href="assets/surti-presentacion.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Descargar PDF</span></a>
+  </div>
+</header>
+<main class="shell">
+  <section class="intro" aria-labelledby="titulo">
+    <div>
+      <p class="kicker">MBA 2026 <span aria-hidden="true">/</span> SEMINARIO DE TESIS II</p>
+      <h1 id="titulo">Validación técnica<br class="desktop-break"> del plan de negocio<span>.</span></h1>
+    </div>
+    <div class="intro-context">
+      <p>Del análisis del MVP a la evaluación comercial y operativa de SURTI+.</p>
+      <img src="assets/ulima.png" alt="Universidad de Lima">
+    </div>
+  </section>
+  <div class="workspace" id="presentacion">
+    <aside class="rail" aria-label="Índice de láminas">
+      <div class="rail-head"><h2>Índice</h2><span>10 láminas</span></div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg>
+        <input id="buscar" type="search" placeholder="Buscar lámina" aria-label="Buscar una lámina">
+      </label>
+      <ul id="indice" class="slide-list"></ul>
+      <p id="sin-resultados" class="no-results" hidden>No hay láminas que coincidan.</p>
+    </aside>
+    <section class="viewer" id="visor" aria-label="Visor de diapositivas">
+      <div class="viewer-top">
+        <div class="viewer-topic"><span class="marker"></span><span id="seccion">Evidencia</span></div>
+        <div class="viewer-options">
+          <button id="compartir" type="button" title="Copiar enlace a esta lámina" aria-label="Copiar enlace a esta lámina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 14 4-4m-6 6-2 2a3 3 0 0 1-4-4l4-4a3 3 0 0 1 4 0m4 0 2-2a3 3 0 0 1 4 4l-4 4a3 3 0 0 1-4 0" transform="translate(1 -1)"/></svg></button>
+          <button id="pantalla" type="button" title="Pantalla completa" aria-label="Pantalla completa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+        </div>
+      </div>
+      <figure class="stage">
+        <img id="lamina" src="assets/laminas/08.webp" alt="Lámina 08. Problema, mercado y evidencia del MVP" width="1825" height="1026" decoding="async" draggable="false">
+      </figure>
+      <div class="viewer-nav">
+        <button id="anterior" class="nav-button" type="button"><span aria-hidden="true">←</span><span>Anterior</span></button>
+        <div class="position"><strong id="numero">08</strong><span aria-hidden="true">/</span><span>17</span><div class="progress" aria-hidden="true"><div id="progreso"></div></div></div>
+        <button id="siguiente" class="nav-button next" type="button"><span>Siguiente</span><span aria-hidden="true">→</span></button>
+      </div>
+      <p id="aviso" class="sr-only" role="status"></p>
+    </section>
+  </div>
+  <details class="reading">
+    <summary>Leer el resumen de la lámina</summary>
+    <h2 id="lectura-titulo">Problema, mercado y evidencia del MVP</h2>
+    <p id="lectura-texto">SURTI+ se enfoca en las reposiciones incompletas de comercios de consumo masivo en Lima Metropolitana.</p>
+  </details>
+  <noscript><p>Activa JavaScript para navegar las láminas o <a href="assets/surti-presentacion.pdf">abre la presentación completa en PDF</a>.</p></noscript>
+</main>
+<footer><div class="shell footer-inner"><span>SURTI+ <span class="footer-divider">/</span> Seminario de Tesis II</span><span class="shortcuts"><kbd>←</kbd> <kbd>→</kbd> Navegar <kbd>F</kbd> Pantalla completa</span></div></footer>
+</body>
+</html>
